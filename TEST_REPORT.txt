@@ -1,0 +1,16 @@
+Python 3.13.5 | Local regression execution
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_closed (test_main.Tests.test_closed) ... ok
+test_empty (test_main.Tests.test_empty) ... ok
+test_multi (test_main.Tests.test_multi) ... ok
+test_open (test_main.Tests.test_open) ... ok
+test_oversize (test_main.Tests.test_oversize) ... ok
+test_reversed (test_main.Tests.test_reversed) ... ok
+test_suffix (test_main.Tests.test_suffix) ... ok
+test_unsatisfied (test_main.Tests.test_unsatisfied) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.012s
+
+OK
